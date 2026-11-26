@@ -1,0 +1,28 @@
+- date: "20 Nov 2026"
+  text: 'I began a three-month research visit to the <a href="https://www.ualberta.ca/">University of Alberta</a> in Edmonton, Canada, hosted by <a href="https://apps.ualberta.ca/directory/person/zshu1">Prof. Zhan Shu</a>.'
+  funding: COVER
+  grant: "101182819"
+- date: "5–8 Oct 2026"
+  text: 'I attended the third ANT Network-Wide Event at <a href="https://www.brunel.ac.uk/">Brunel University of London</a>, UK, and presented my research to the network.'
+  funding: ANT
+  grant: "101169439"
+- date: "May–Jul 2026"
+  text: 'I visited <a href="https://www.tugraz.at/en/home/">Graz University of Technology (TU Graz)</a>, Austria, hosted by <a href="https://sites.google.com/view/olgasaukh/home">Assoc. Prof. Olga Saukh</a> in the Embedded Learning and Sensing Systems group, and worked with <a href="https://twwinde.github.io/">Wenwu Tang</a>.'
+  funding: ANT
+  grant: "101169439"
+- date: "23–26 Mar 2026"
+  text: 'I joined the second ANT Network-Wide Event online, hosted at The Beacon in Antwerp, Belgium.'
+  funding: ANT
+  grant: "101169439"
+- date: "8 Feb–8 Mar 2026"
+  text: 'I visited <a href="https://www.ntu.edu.sg/">Nanyang Technological University (NTU)</a>, Singapore, for academic exchange with Assoc. Prof. Tianwei Zhang and Prof. Yong Liang Guan, exploring opportunities for research collaboration.'
+  funding: COVER
+  grant: "101182819"
+- date: "27–31 Oct 2025"
+  text: 'I attended the ANT doctoral network kick-off meeting at <a href="https://www.tudelft.nl/en/">Delft University of Technology (TU Delft)</a>, the Netherlands.'
+  funding: ANT
+  grant: "101169439"
+- date: "20 Oct 2025"
+  text: 'I joined the <a href="https://ant-dn.eu/">ANT Marie Skłodowska-Curie Doctoral Network</a> and enrolled as a PhD candidate at the University of Reading, supervised by Assoc. Prof. Xiaomin Chen.'
+  funding: ANT
+  grant: "101169439"

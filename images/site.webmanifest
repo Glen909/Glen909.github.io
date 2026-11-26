@@ -1,14 +1,14 @@
 {
-    "name": "",
-    "short_name": "",
+    "name": "Gaoxuan Li | 李高轩",
+    "short_name": "Gaoxuan Li",
     "icons": [
        {
-          "src": "/android-chrome-192x192.png",
+          "src": "gaoxuan-192.png",
           "sizes": "192x192",
           "type": "image/png"
        },
        {
-        "src": "/android-chrome-512x512.png",
+        "src": "gaoxuan-512.png",
         "sizes": "512x512",
         "type": "image/png"
         }

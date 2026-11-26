@@ -1,0 +1,101 @@
+- id: cyclegan-weather
+  title: "Enhancing Autonomous Driving Perception under Complex Weather Conditions through CycleGAN-based Driving Scene Generation"
+  authors: ["Litong Liu", "Gaoxuan Li", "Yaya Huang", "Yixuan Dong", "Chee Ming Ting", "Junn Yong Loo"]
+  venue: "IEEE ICIP"
+  year: 2025
+  pages: "319–324"
+  authorship: "Second author"
+  doi: "10.1109/ICIP55913.2025.11084590"
+  code: "https://github.com/lliu0118/Optimized-CycleGAN"
+  image: "images/publications/cyclegan-weather.png"
+  image_width: 1120
+  image_height: 685
+  image_alt: "Optimized CycleGAN architecture from Figure 1 of the ICIP 2025 paper"
+  highlights:
+    - "An enhanced CycleGAN generates driving scenes under adverse weather conditions, using a multi-scale discriminator, feature matching, and channel-level structural similarity."
+    - "Evaluation with YOLOv8, Faster R-CNN, and EfficientDet examines how weather augmentation improves detection robustness."
+
+- id: st-hcss
+  title: "ST-HCSS: Deep Spatio-Temporal Hypergraph Convolutional Neural Network for Soft Sensing"
+  authors: ["Hwa Hui Tew", "Fan Ding", "Gaoxuan Li", "Junn Yong Loo", "Chee-Ming Ting", "Ze Yang Ding", "Chee Pin Tan"]
+  venue: "IEEE ICASSP"
+  year: 2025
+  authorship: "Third author"
+  doi: "10.1109/ICASSP49660.2025.10890078"
+  arxiv: "2501.02016"
+  code: "https://github.com/htew0001/ST-HCSS"
+  image: "images/publications/st-hcss.png"
+  image_width: 1000
+  image_height: 455
+  image_alt: "ST-HCSS architecture with multi-view mixing, hypergraph structure learning, and convolutional representation learning"
+  highlights:
+    - "Learns higher-order relationships among industrial sensors without a predefined hypergraph structure."
+    - "Combines temporal and hypergraph convolutions to model sensor dynamics and estimate hard-to-measure process variables."
+
+- id: gnn-cryptocurrency
+  title: "Exploring GCN, GAT, and GIN Fusion for Illicit Transaction Classification in Cryptocurrency Networks"
+  authors: ["Gaoxuan Li", "Xinyu Tang"]
+  venue: "ICIT"
+  year: 2024
+  pages: "49–53"
+  authorship: "First author"
+  doi: "10.1145/3718391.3718399"
+  image: "images/defi.jpg"
+  image_width: 500
+  image_height: 300
+  image_alt: "Graph neural network fusion for cryptocurrency transaction classification"
+  highlights:
+    - "Studies four fusion architectures combining GCN, GAT, and GIN for illicit transaction detection on the Elliptic Bitcoin dataset."
+    - "Evaluates how complementary graph representations improve transaction classification over individual architectures."
+
+- id: fedbchain
+  title: "FedBChain: A Blockchain-Enabled Federated Learning Framework for Improving DeepConvLSTM with Comparative Strategy Insights"
+  authors: ["Gaoxuan Li", "Chern Hong Lim", "Qiyao Ma", "Xinyu Tang", "Hwa Hui Tew", "Fan Ding", "Xuewen Luo"]
+  venue: "IEEE SMC"
+  year: 2024
+  pages: "2607–2612"
+  authorship: "First author"
+  doi: "10.1109/SMC54092.2024.10831884"
+  arxiv: "2407.21282"
+  code: "https://github.com/Glen909/FedBChain"
+  image: "images/1_500x300.png"
+  image_width: 500
+  image_height: 300
+  image_alt: "FedBChain blockchain-enabled federated learning framework for human activity recognition"
+  highlights:
+    - "Integrates federated learning with a single-layer DeepConvLSTM for distributed human activity recognition."
+    - "Compares five federated learning strategies and three hidden-layer sizes across three real-world datasets, reporting average metric improvements above 4% over centralized training."
+
+- id: kans
+  title: "KANS: Knowledge Discovery Graph Attention Network for Soft Sensing in Multivariate Industrial Processes"
+  authors: ["Hwa Hui Tew", "Gaoxuan Li", "Fan Ding", "Xuewen Luo", "Junn Yong Loo", "Chee-Ming Ting", "Ze Yang Ding", "Chee Pin Tan"]
+  venue: "IEEE SMC"
+  year: 2024
+  pages: "4377–4383"
+  authorship: "Second author"
+  doi: "10.1109/SMC54092.2024.10831311"
+  arxiv: "2501.02015"
+  image: "images/publications/kans.png"
+  image_width: 1000
+  image_height: 365
+  image_alt: "KANS framework for sensor embeddings, graph structure discovery, and graph attention-based soft sensing"
+  highlights:
+    - "Discovers relationships among industrial process variables using sensor embeddings and unsupervised graph structure learning."
+    - "Uses graph attention for soft sensing and interpretable analysis of sensor correlations without a predefined topology."
+
+- id: ehmpp
+  title: "Energy-Efficient Hybrid Model Predictive Trajectory Planning for Autonomous Electric Vehicles"
+  authors: ["Fan Ding", "Xuewen Luo", "Gaoxuan Li", "Hwa Hui Tew", "Junn Yong Loo", "Chor Wai Tong", "A. S. M. Bakibillah", "Ziyuan Zhao", "Zhiyu Tao"]
+  venue: "IEEE SMC"
+  year: 2024
+  pages: "1263–1269"
+  authorship: "Third author"
+  doi: "10.1109/SMC54092.2024.10831081"
+  arxiv: "2411.06111"
+  image: "images/publications/ehmpp.png"
+  image_width: 1000
+  image_height: 680
+  image_alt: "Vehicle dynamics diagram showing traction, braking, regeneration, air resistance, friction, and gravity"
+  highlights:
+    - "Introduces an energy-efficient hybrid model predictive planner that adapts its optimization to acceleration, cruising, and deceleration."
+    - "Evaluates motion planning and energy recovery in Prescan, CarSim, and MATLAB simulations without requiring additional vehicle hardware."
