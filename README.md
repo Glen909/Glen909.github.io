@@ -36,7 +36,7 @@ Generated files in `_site/`, local caches, and the original photo upload archive
 
 Photo journal images and thumbnails are in `images/gallery/`; publication figures are in `images/publications/`. The Mandarin pronunciation audio is `assets/audio/gaoxuan.wav`.
 
-The CV, former running gallery, and earlier demo page are excluded from the generated website.
+Legacy CVs, the former running gallery, demo pages, template documentation, and unused assets are no longer tracked. Local copies are retained and ignored by Git.
 
 ## GitHub Pages
 
@@ -46,10 +46,6 @@ Set `repository` in `_config.yml` to the destination's `<username>/<repository>`
 
 See [GitHub's Pages quickstart](https://docs.github.com/en/pages/quickstart) and [publishing-source instructions](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 
-## Optional citation crawler
-
-Google Scholar statistics are disabled by default. The crawler workflow is also skipped unless the repository variable `ENABLE_GOOGLE_SCHOLAR_CRAWLER` is set to `true`. Before enabling it, configure the `GOOGLE_SCHOLAR_ID` repository secret and enable `google_scholar_stats_enabled` in `_config.yml` as appropriate for the page's citation elements.
-
 ## License and credits
 
-The original template is MIT licensed; see `LICENSE`. AcadHomepage builds on Minimal Mistakes and AcademicPages. Font Awesome and Academicons retain their respective licenses. Publication figures are credited through the corresponding paper's authors and links.
+The original template is MIT licensed; see `LICENSE`. AcadHomepage builds on Minimal Mistakes and AcademicPages. Font Awesome retains its respective license. Publication figures are credited through the corresponding paper's authors and links.

@@ -11,8 +11,6 @@ description              : "Gaoxuan Li is a PhD candidate at the University of R
 repository               : "Glen909/Glen909.github.io"
 url                      : "https://glen909.github.io"
 baseurl                  : ""
-google_scholar_stats_enabled : false
-google_scholar_stats_use_cdn : true
 
 # google analytics
 google_analytics_id      :  # get google_analytics_id from https://analytics.google.com/analytics/
@@ -70,6 +68,16 @@ include:
   - _pages
   - files
 exclude:
+  - "assets/css/collapse.css"
+  - "assets/js/collapse.js"
+  - "assets/css/academicons*.css"
+  - "assets/fonts/academicons.*"
+  - "images/android-chrome-*.png"
+  - "images/apple-touch-icon.png"
+  - "images/favicon*"
+  - "images/me.png"
+  - "images/pic_arc.jpg"
+  - "images/rsz_pic_arc.jpg"
   - upload.zip
   - upload
   - running

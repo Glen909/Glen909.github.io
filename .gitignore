@@ -5,3 +5,23 @@ push.sh
 .jekyll-cache/
 /upload.zip
 /upload/
+
+# Retired content kept locally; not part of the current website.
+/cv*.pdf
+/running/
+/dd.html
+/docs/
+/.github/FUNDING.yml
+/.github/workflows/google_scholar_crawler.yaml
+/google_scholar_crawler/
+/_includes/fetch_google_scholar_stats.html
+/assets/css/collapse.css
+/assets/js/collapse.js
+/assets/css/academicons*.css
+/assets/fonts/academicons.*
+/images/android-chrome-*.png
+/images/apple-touch-icon.png
+/images/favicon*
+/images/me.png
+/images/pic_arc.jpg
+/images/rsz_pic_arc.jpg
